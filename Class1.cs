@@ -50,8 +50,8 @@ namespace LibraryLib
         }
         
         /// формирует код книги вида CAT_number где:
-        /// category: строка категории (например FIC, SCI или любое другое)
-        /// number: если > 0, используется как номер; если <= 0, генерируется случайный номер
+        /// category: строка категории (например FIC, SCI)
+        /// number: если > 0, используется как номер,, если <= 0, то генерируется случайный номер
         /// возвращает строку вида CAT_0001
         public string GenerateBookCode(string category, int number)
         {
@@ -82,4 +82,5 @@ namespace LibraryLib
         }
     }
 }
+
 
